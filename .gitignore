@@ -1,3 +1,6 @@
 .env
 storage/
 reports/
+
+app/public/uploads/*
+!app/public/uploads/.htaccess
