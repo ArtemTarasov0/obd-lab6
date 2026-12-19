@@ -1,5 +1,4 @@
--- Лабораторна робота № 6. Крок 5: обліковий запис застосунку 
-
+-- користувач БД для сайту
 CREATE USER IF NOT EXISTS 'app_sec'@'%' IDENTIFIED BY 'change_me_strong_password';
 REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'app_sec'@'%';
 GRANT SELECT ON secdemo.users TO 'app_sec'@'%';
