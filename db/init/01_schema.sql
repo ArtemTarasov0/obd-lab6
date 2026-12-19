@@ -5,11 +5,11 @@ DROP TABLE IF EXISTS messages; DROP TABLE IF EXISTS students; DROP TABLE IF EXIS
 CREATE TABLE users (
   id            INT AUTO_INCREMENT PRIMARY KEY,
   login         VARCHAR(30)  NOT NULL UNIQUE,
-  password_md5  CHAR(32)     NOT NULL,          -- ЗАСТАРІЛО: використовує вразливий варіант
-  password_hash VARCHAR(255) NOT NULL,          -- bcrypt: використовує виправлений варіант
+  password_md5  CHAR(32)     NOT NULL,         
+  password_hash VARCHAR(255) NOT NULL,          
   role          ENUM('admin','user') NOT NULL DEFAULT 'user',
   email         VARCHAR(100) NOT NULL,
-  secret_note   VARCHAR(200),                   -- «чутливі» дані, які не мають бачити інші
+  secret_note   VARCHAR(200),                  
   balance       DECIMAL(10,2) NOT NULL DEFAULT 0
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 INSERT INTO users (login, password_md5, password_hash, role, email, secret_note, balance) VALUES
