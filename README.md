@@ -96,7 +96,7 @@ bash tests/attack_tests.sh http://localhost:8081
 | ZAP - Low | 10 | 7 |
 | ZAP - Informational | 4 | 5 (додалась пасивна підказка щодо атрибутів форм) |
 
-Сповіщення `High: 1` у ZAP після виправлень пов'язане не з моїм кодом, а з версією PHP у базовому Docker-образі `php:8.3-apache`. Із Medium зникли попередження про відсутність CSRF-токенів і `X-Frame-Options`, а CSP тепер відсутній лише на трьох сторінках 404 (`robots.txt`, `sitemap.xml`, `script`).
+`High: 1` у ZAP після виправлень пов'язане не з моїм кодом, а з версією PHP у базовому Docker-образі `php:8.3-apache`. Із Medium зникли попередження про відсутність CSRF-токенів і `X-Frame-Options`, а CSP тепер відсутній лише на трьох сторінках 404 (`robots.txt`, `sitemap.xml`, `script`).
 
 ## Висновок
 
